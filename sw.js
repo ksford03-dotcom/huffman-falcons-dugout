@@ -1,8 +1,8 @@
 /* Keeps the app opening at a field with no signal. Always tries the network
    first, so updates show up as soon as you're online; falls back to the last
    copy it saw. Never touches the database requests. */
-const CACHE = "falcons-shell-v1";
-const SHELL = ["./", "index.html", "app.js?v=1", "logic.js?v=1", "lineup.js?v=1", "analytics.js?v=1", "insights.js?v=1", "logo.js?v=1", "config.js?v=1", "manifest.webmanifest", "icon-192.png", "apple-touch-icon.png"];
+const CACHE = "falcons-shell-v2";
+const SHELL = ["./", "index.html", "app.js?v=2", "logic.js?v=2", "lineup.js?v=2", "analytics.js?v=2", "insights.js?v=2", "logo.js?v=2", "config.js?v=2", "manifest.webmanifest", "icon-192.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
   // cache: "reload" skips the browser's own HTTP cache (GitHub Pages lets it keep files 10 minutes)
